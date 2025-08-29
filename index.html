@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css">
+    <title>Entrega 2</title>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+
+<body>
+
+    <h1>Bienvenido a nuestro Minimarket!</h1>
+    <div>
+        <button id="verProductos" class="botonT">Total de productos</button>
+        <button id="agregarProd" class="botonT">Agregar producto</button>
+        <button id="filtrarProd" class="botonT">Filtrar producto</button>
+        <button id="eliminarProd" class="botonT">Eliminar producto</button>
+    </div>
+    
+    <!-- AGREGAR PRODUCTOS  -->
+    <div id="agp">
+        <form action="">
+            <p>
+                <label>Nombre del Producto</label>
+                <input id="nb" type="text" required>
+            </p>
+            <p>
+                <label>Precio</label>
+                <input id="pc" type="number" required>
+            </p>
+            <button type="button" id="agpb"> Agregar</button>
+        </form>
+    </div>
+
+    <!-- ELIMINAR PRODUCTOS  -->
+    <div id="eliminarP">
+        <form action="">
+            <p>
+                <label>Id del Producto a Eliminar</label>
+                <input id="valorIdEliminar" type="number" required>
+            </p>
+            <button type="button" id="buscarE"> Buscar</button>
+        </form>
+    </div>
+
+
+
+    <!-- FILTRAR PRODUCTOS  -->
+    <div id="filtrarP">
+        <form action="">
+            <p>
+                <label>Id del Producto a Filtrar</label>
+                <input id="valorIdFiltrar" type="number" required>
+            </p>
+            <button type="button" id="buscarF"> Buscar</button>
+        </form>
+    </div>
+
+    <!-- PRODUCTOS  -->
+    <div id="productos">
+        <hr>
+        <p id="pd">No hay productos disponibles</p>
+    </div>
+
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>
